@@ -1,0 +1,21 @@
+
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.Xil/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Compcarta generated temporary databases
+# Review these before adding tool-specific rules
